@@ -1,4 +1,4 @@
-# memberlist [![GoDoc](https://godoc.org/github.com/hashicorp/memberlist?status.png)](https://godoc.org/github.com/hashicorp/memberlist) [![CircleCI](https://circleci.com/gh/hashicorp/memberlist.svg?style=svg)](https://circleci.com/gh/hashicorp/memberlist)
+# memberlist [![Go Reference](https://pkg.go.dev/badge/github.com/grafana/memberlist.svg)](https://pkg.go.dev/github.com/grafana/memberlist)
 
 memberlist is a [Go](http://www.golang.org) library that manages cluster
 membership and member failure detection using a gossip based protocol.
@@ -30,7 +30,7 @@ Memberlist is surprisingly simple to use. An example is shown below:
 ```go
 /* Create the initial memberlist from a safe configuration.
    Please reference the godoc for other default config types.
-   http://godoc.org/github.com/hashicorp/memberlist#Config
+   https://pkg.go.dev/github.com/grafana/memberlist#Config
 */
 list, err := memberlist.Create(memberlist.DefaultLocalConfig())
 if err != nil {
@@ -59,7 +59,7 @@ Memberlist provides a default configuration that offers a good starting point,
 but errs on the side of caution, choosing values that are optimized for
 higher convergence at the cost of higher bandwidth usage.
 
-For complete documentation, see the associated [Godoc](http://godoc.org/github.com/hashicorp/memberlist).
+For complete documentation, see the associated [Godoc](https://pkg.go.dev/github.com/grafana/memberlist).
 
 ## Protocol
 
