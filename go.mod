@@ -1,4 +1,4 @@
-module github.com/hashicorp/memberlist
+module github.com/grafana/memberlist
 
 go 1.25
 

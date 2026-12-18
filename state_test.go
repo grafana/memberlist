@@ -19,7 +19,7 @@ import (
 	metrics "github.com/hashicorp/go-metrics"
 	"github.com/stretchr/testify/require"
 
-	iretry "github.com/hashicorp/memberlist/internal/retry"
+	iretry "github.com/grafana/memberlist/internal/retry"
 )
 
 func HostMemberlist(host string, t *testing.T, f func(*Config)) *Memberlist {
